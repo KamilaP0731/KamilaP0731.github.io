@@ -69,8 +69,9 @@
         //////////////////////////////////////////////////////////////////
 
         // TODO 2 - Variable declarations
-
-
+ var positionX = 0;
+ var points =0
+var speed = 10
 
 
 
@@ -79,8 +80,10 @@
          * Each time it is called, it should move the Box to a new location.
          * If the box drifts off the screen, turn it around!
          */
-        function update() {
-
+       function update() {
+  moveBoxTo(positionX);
+  positionX += speed; 
+  speed += 3
         
 
           
@@ -94,6 +97,10 @@
          * - move the box to the left side of the screen.
          */
         function handleBoxClick() {
+          positionX = 0;
+          points++;
+          changeBoxText(points)
+          speed += 3
 
 
 
