@@ -133,7 +133,7 @@ var Gamification = (function () {
     view.addChild(player1);
 
     // Add tooltip to identify player 1
-    addPlayerTooltip(player1, "P1", "#00FF00");
+    addPlayerTooltip(player1, "P1", "#ff00c3");
 
     // Add temporary pointer
     addTemporaryPointer(player1);
